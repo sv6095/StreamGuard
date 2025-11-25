@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-wheel-metadata/
+*.egg-info/
+
+# Spark / data artifacts
+*.parquet
+*.delta
+*.csv
+*.log
+*.tmp
+spark-warehouse/
+metastore_db/
+derby.log
+
+# IDEs / editors
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Streamlit / local state
+.streamlit/secrets.toml
+
+# Credentials
+*.pem
+*.key
+*.crt
+*.env
+.env.*
+
+# Coverage / testing
+.pytest_cache/
+.coverage
+coverage.xml
+
+# Build
+dist/
+build/
+
+requirements.txt
+
+
